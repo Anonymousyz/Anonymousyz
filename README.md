@@ -2,7 +2,7 @@
 
 ## 从分析到决策，从技术到应用
 
-我公开的是一组可检查的方法和本地工具。它们围绕同一个问题：研究材料和 AI 原型，怎样在边界、证据和责任明确之后，交给负责人作出决定。
+我把可以公开、可以复查的方法和本地工具放在这里。它们处理同一类问题：当研究材料或 AI 原型的边界、证据和责任已经说清，怎样把它们整理成供负责人判断和决策的材料。
 
 ## 按问题进入
 
@@ -13,7 +13,7 @@
 | 把研究和评审材料整理成可审议的决策包 | [Research-to-Decision Toolkit](https://github.com/Anonymousyz/research-to-decision-toolkit) | 证据矩阵、决策模板、论证与判断写作模块、虚构案例 |
 | 在写方案时先做一轮上线追问 | [AI Launch Red Team](https://github.com/Anonymousyz/ai-launch-red-team) | 可在 Claude Code、Cursor 或 Codex 中使用的双语红队技能 |
 
-## 这组作品怎样衔接
+## 它们怎样衔接
 
 先用资源目录找到可用工具和标准；再把业务流程、数据边界、评估、人工复核、运行责任和回滚条件放进同一份评审材料；需要拍板时，再把备选方案、证据和未决问题整理成交由负责人审阅的决策包。
 
@@ -23,10 +23,10 @@
 
 仓库收录公开资料、虚构或脱敏案例、方法文档和可在本地运行的工具；不收录客户、雇主、个人信息、真实运行数据或保密材料。
 
-想按文件查看实现、测试、案例和边界，可从 [AI Prototype-to-Production Toolkit 的证据地图](https://github.com/Anonymousyz/ai-prototype-to-production-toolkit/blob/main/docs/portfolio_evidence_map.md) 开始。
+如果想按文件查看实现、测试、案例和边界，可从 [AI Prototype-to-Production Toolkit 的证据地图](https://github.com/Anonymousyz/ai-prototype-to-production-toolkit/blob/main/docs/portfolio_evidence_map.md) 开始。
 
 ## In English
 
-This profile links a set of inspectable methods and local tools for a recurring task: turning research material and AI prototypes into bounded review and decision work.
+This profile collects public methods and local tools for a recurring task: turning research material and AI prototypes into review and decision material with clear boundaries.
 
 The repositories publish public sources, fictional or sanitized examples, documentation, and local software. They do not claim customer outcomes, production approval, or independent certification. Each repository states its own method status and operating boundary.
