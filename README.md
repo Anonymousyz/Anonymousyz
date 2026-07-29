@@ -4,6 +4,8 @@
 
 我把可以公开、可以复查的方法和本地工具放在这里。它们处理同一类问题：当研究材料或 AI 原型的边界、证据和责任已经说清，怎样把它们整理成供负责人判断和决策的材料。
 
+项目状态、适用边界和反馈方式见 [STATUS.md](STATUS.md)。
+
 ## 按问题进入
 
 | 想解决的事 | 从这里开始 | 可以查看 |
@@ -12,6 +14,7 @@
 | 评审一个 AI 原型能否进入受控试点或生产讨论 | [AI Prototype-to-Production Toolkit](https://github.com/Anonymousyz/ai-prototype-to-production-toolkit) | 本地 CLI、固定输入结构、否决条件、虚构案例与报告 |
 | 把研究和评审材料整理成可审议的决策包 | [Research-to-Decision Toolkit](https://github.com/Anonymousyz/research-to-decision-toolkit) | 证据矩阵、决策模板、论证与判断写作模块、虚构案例 |
 | 在写方案时先做一轮上线追问 | [AI Launch Red Team](https://github.com/Anonymousyz/ai-launch-red-team) | 可在 Claude Code、Cursor 或 Codex 中使用的双语红队技能 |
+| 在署名前复查方案、报告和决策材料 | [Quality AI Writing](https://github.com/Anonymousyz/quality-ai-writing) | 可追溯来源、署前标准、虚构或脱敏判例与审稿技能 |
 
 ## 它们怎样衔接
 
